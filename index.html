@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Josephine Monica - Telecommunication Engineer</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* CSS Kustom untuk animasi kotak dan font */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Animasi untuk kartu/kotak */
+        .animated-box {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .animated-box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.2), 0 8px 10px -6px rgb(0 0 0 / 0.2);
+        }
+    </style>
+    <script>
+        // Konfigurasi custom untuk Tailwind CSS dengan palet warna baru
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'almost-black': '#1A1A1D',
+                        'dark-purple': '#3B1C32',
+                        'magenta': '#6A1E55',
+                        'muted-purple': '#A64D79',
+                        'light-text': '#F1F1F1',
+                        'subtle-text': '#C7C7C7',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-almost-black text-subtle-text">
+
+    <!-- Header -->
+    <header class="bg-dark-purple/80 backdrop-blur-lg fixed top-0 left-0 right-0 z-50 shadow-lg shadow-almost-black/20">
+        <div class="container mx-auto px-4">
+            <nav class="flex justify-between items-center py-4">
+                <a href="#" class="text-2xl font-bold text-light-text">JOJO</a>
+                <ul class="hidden md:flex items-center space-x-6">
+                    <li><a href="#education" class="text-light-text hover:text-muted-purple transition duration-300">Education</a></li>
+                    <li><a href="#skills" class="text-light-text hover:text-muted-purple transition duration-300">Skills</a></li>
+                    <li><a href="#portfolio" class="text-light-text hover:text-muted-purple transition duration-300">Portfolio</a></li>
+                    <li><a href="#contact" class="text-light-text hover:text-muted-purple transition duration-300">Contact</a></li>
+                </ul>
+                <a href="https://drive.google.com/uc?export=download&id=1Ap7k9ttnbYa1RxD378Fpfus6ZjUnvW_N" 
+               target="_blank" 
+               class="hidden md:block bg-muted-purple text-white font-bold py-2 px-6 rounded-lg hover:bg-magenta transition duration-300">
+                Resume
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section dengan Gambar Profil -->
+        <section id="hero" class="min-h-screen flex items-center bg-almost-black text-white pt-20">
+            <div class="container mx-auto px-4 grid md:grid-cols-2 gap-8 items-center">
+                <!-- Konten Teks -->
+                <div class="text-center md:text-left">
+                    <h1 class="text-4xl md:text-6xl font-bold leading-tight text-light-text">Josephine Monica</h1>
+                    <p class="text-xl md:text-2xl text-muted-purple mt-2">Undergraduate Telecommunication Engineering Student</p>
+                    <p class="mt-4 text-subtle-text">
+                        Final-year Telecommunication Engineering student at Telkom University. Currently focused on network planning and mobile application development, with a growing interest in cybersecurity and future-network infrastructure.
+                    </p>
+                    <a href="https://drive.google.com/uc?export=download&id=1Ap7k9ttnbYa1RxD378Fpfus6ZjUnvW_N" target="_blank" 
+                    class="mt-8 inline-block bg-muted-purple text-white font-bold py-3 px-8 rounded-lg hover:bg-magenta transition duration-300">
+                    View Resume
+                    </a>
+                </div>
+                <!-- Gambar Profil -->
+                <div class="flex justify-center items-center p-4">
+                    <div class="relative w-[250px] h-[250px] md:w-[350px] md:h-[350px]">
+                        <div class="absolute inset-0 bg-muted-purple rounded-full blur-2xl opacity-40 animate-pulse"></div>
+                        <!-- GANTI 'src' DENGAN URL GAMBAR PROFIL ANDA -->
+                        <img src="./images/jojoo.jpg" 
+                             alt="Foto Profil Josephine Monica" 
+                             class="relative w-full h-full object-cover rounded-full border-8 border-dark-purple shadow-2xl">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="py-20 bg-dark-purple">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl font-bold text-light-text mb-12">My Education</h2>
+                <div class="flex flex-wrap justify-center gap-8">
+                    <!-- Telkom University -->
+                    <div class="animated-box bg-almost-black p-8 rounded-xl shadow-lg w-full md:w-1/3">
+                        <h3 class="text-xl font-bold text-light-text">Undergraduate Telecommunication Engineering</h3>
+                        <p class="text-subtle-text mt-1">Telkom University</p>
+                        <p class="text-muted-purple font-semibold mt-2">2022 - 2026</p>
+                    </div>
+                    <!-- SMAN 3 Bandung -->
+                    <div class="animated-box bg-almost-black p-8 rounded-xl shadow-lg w-full md:w-1/3">
+                        <h3 class="text-xl font-bold text-light-text"> MIPA</h3>
+                        <p class="text-subtle-text mt-1">SMAN 3 Bandung</p>
+                        <p class="text-muted-purple font-semibold mt-2">2019 - 2022</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-20 bg-almost-black">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl font-bold text-light-text mb-12">Skills & Expertise</h2>
+                <div class="flex flex-wrap justify-center gap-4 md:gap-6">
+                    <!-- Daftar Skill -->
+                    <div class="animated-box bg-dark-purple text-light-text font-semibold py-3 px-6 rounded-full hover:bg-muted-purple">Mobile & Web Development: Flutter, Python, HTML, CSS.</div>
+                    <div class="animated-box bg-dark-purple text-light-text font-semibold py-3 px-6 rounded-full hover:bg-muted-purple">Engineering: QGIS, CST Studio Suite, Arduino IDE, Cisco Packet Tracer.</div>
+                    <div class="animated-box bg-dark-purple text-light-text font-semibold py-3 px-6 rounded-full hover:bg-muted-purple">UI/UX & Design: Figma, Blender, Unity (AR Development).</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="py-20 bg-dark-purple">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-light-text text-center mb-12">My Portfolio</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Project 1: Website Development -->
+                    <div class="animated-box bg-almost-black rounded-xl shadow-lg overflow-hidden border border-muted-purple/20">
+                        <img src="https://placehold.co/400x250/6A1E55/F1F1F1?text=Web+Dev" alt="Website Development Project" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-light-text">Web GIS for Bandung Museum Mapping</h3>
+                            <p class="mt-2 text-subtle-text text-sm">Built a Web GIS platform to map museum locations in Bandung using QGIS for spatial data processing.</p>
+                            <a href="https://josephinemncaa.github.io/WebGISMuseum/" target="_blank" class="mt-4 inline-flex items-center gap-2 text-muted-purple hover:text-magenta font-semibold transition duration-300">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22v3.293c0 .319.192.694.805.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                View on GitHub
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Project 2: 5G NR Project -->
+                    <div class="animated-box bg-almost-black rounded-xl shadow-lg overflow-hidden">
+                        <img src="https://placehold.co/400x250/A64D79/F1F1F1?text=5G+NR" alt="5G NR Project" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-light-text">5G NR deployment</h3>
+                            <p class="mt-2 text-subtle-text"> Designed 5G NR deployment for East Bandung using Atoll and QGIS for tower mapping, comprehensive link budget, and capacity calculations.</p>
+                            <a href="https://drive.google.com/file/d/1hAovUMtxNEONxD-p8N3RvEQSMun6DgXE/view?usp=drive_link" target="_blank" 
+                            class="mt-2 inline-block bg-muted-purple text-white font-bold py-3 px-8 rounded-lg hover:bg-magenta transition duration-300">
+                            View Project
+                        </a>
+                        </div>
+                    </div>
+                    <!-- Project 3: Phishing Simulation -->
+                    <div class="animated-box bg-almost-black rounded-xl shadow-lg overflow-hidden">
+                        <img src="https://placehold.co/400x250/3B1C32/F1F1F1?text=Phishing+Sim" alt="Phishing Simulation Project" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-light-text">Phishing Simulation</h3>
+                            <p class="mt-2 text-subtle-text">Created a phishing simulation tool to train users on identifying suspicious emails.</p>
+                            <a href="https://drive.google.com/file/d/1KYgzfZJKZFHY1EoZyIEg-ocNeu4oAhkG/view?usp=drive_link" target="_blank" 
+                            class="mt-2 inline-block bg-muted-purple text-white font-bold py-3 px-8 rounded-lg hover:bg-magenta transition duration-300">
+                            View Project
+                        </a>
+                        </div>
+                    </div>
+                    <!-- Project 4: Trans.Porto: Interactive AR Storybook -->
+                    <div class="animated-box bg-almost-black rounded-xl shadow-lg overflow-hidden">
+                        <img src="https://placehold.co/400x250/A64D79/F1F1F1?text=3D+Design" alt="3D Design Project" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-light-text">Trans.Porto: Interactive AR Storybook</h3>
+                            <p class="mt-2 text-subtle-text">Developed an interactive Augmented Reality (AR) children's storybook application for transportation learning.</p>
+                            <a href="https://drive.google.com/file/d/1jr6DwyG9HFD-Ea3CQPrb2gSujRjp1QFv/view?usp=drive_link" target="_blank" 
+                            class="mt-2 inline-block bg-muted-purple text-white font-bold py-3 px-8 rounded-lg hover:bg-magenta transition duration-300">
+                            View Project
+                        </a>
+                        </div>
+                    </div>
+                    <!-- Project 5: Mobile App Dev -->
+                    <div class="animated-box bg-almost-black rounded-xl shadow-lg overflow-hidden">
+                        <img src="https://placehold.co/400x250/3B1C32/F1F1F1?text=AR+Project" alt="Augmented Reality Project" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-light-text">Mobile App Development</h3>
+                            <p class="mt-2 text-subtle-text">Created mobile applications for Android platforms using Flutter and Dart.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-almost-black">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl font-bold text-light-text mb-4">Get In Touch</h2>
+                <p class="text-subtle-text max-w-2xl mx-auto mb-12">
+                    I am always open to new opportunities and would love to hear from you. If you have any questions or just want to say hello, please don't hesitate to contact me.
+                </p>
+                <div class="flex flex-col md:flex-row justify-center items-center gap-8 md:gap-12">
+                    <!-- Email -->
+                    <a href="mailto:josephinemonica07@gmail.com" class="animated-box flex items-center gap-4 bg-dark-purple p-6 rounded-lg w-full md:w-auto">
+                        <svg class="w-8 h-8 text-muted-purple" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+                        </svg>
+                        <div> 
+                            <h3 class="text-lg font-semibold text-light-text text-left">Email</h3>
+                            <p class="text-subtle-text text-left">josephinemonica07@gmail.com</p>
+                        </div>
+                    </a>
+                    <!-- LinkedIn -->
+                    <a href="https://www.linkedin.com/in/josephine-monica-7a66a424b/" target="_blank" class="animated-box flex items-center gap-4 bg-dark-purple p-6 rounded-lg w-full md:w-auto">
+                        <svg class="w-8 h-8 text-muted-purple" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                        </svg>
+                        <div>
+                            <h3 class="text-lg font-semibold text-light-text text-left">LinkedIn</h3>
+                            <p class="text-subtle-text text-left">linkedin.com/in/josephinemnca</p>
+                            </div>
+                    </a>
+                    <!-- Github -->
+                    <a href="https://github.com/Josephinemncaa" target="_blank" class="animated-box flex items-center gap-4 bg-dark-purple p-6 rounded-lg w-full md:w-auto">
+                        <svg class="w-8 h-8 text-muted-purple" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22v3.293c0 .319.192.694.805.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                        <div>
+                            <h3 class="text-lg font-semibold text-light-text text-left">GitHub</h3>
+                            <p class="text-subtle-text text-left">github.com/Josephinemncaa</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="bg-dark-purple text-subtle-text py-12 border-t border-almost-black">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2024 Josephine Monica. All rights reserved.</p>
+            <p class="mt-2">Built with <span class="text-muted-purple">Tailwind CSS</span> and ❤️</p>
+        </div>
+    </footer>
+
+</body>
+</html>

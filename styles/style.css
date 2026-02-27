@@ -1,0 +1,545 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+/* Color Palette: https://colorhunt.co/palette/2135553e5879d8c4b6f5efe7
+--color-dark-blue: #213555;
+--color-medium-blue: #3E5879;
+--color-beige: #D8C4B6;
+--color-ivory: #F5EFE7;
+*/
+
+:root {
+    /* Text Colors */
+    --primaryTextColor: #213555; /* Dark Blue for headings and important text */
+    --secondaryTextColor: #3E5879; /* Medium Blue for body text and paragraphs */
+    --heroTextColor: #F5EFE7; /* Ivory for text on dark backgrounds */
+
+    /* Border & Line Colors */
+    --borderColor: #D8C4B6; /* Beige for subtle borders */
+    --lineColor: #D8C4B6; /* Beige for lines and dividers */
+
+    /* Background Colors */
+    --primaryBackgroundColor: #F5EFE7; /* Ivory for main page background */
+    --secondaryBackgroundColor: #ffffff; /* White for cards to make them pop */
+    --thirdBackgroundColor: #e9e2db; /* A slightly darker beige for icon backgrounds */
+    --heroBackgroundColor: #213555; /* Dark Blue for hero and CTA sections */
+
+    /* Icon & Interactive Colors */
+    --primaryIconColor: #3E5879; /* Medium Blue for icons */
+    --primaryIconColorHover: #213555; /* Dark Blue for icon hover */
+    --socialIconColor: #F5EFE7; /* Ivory for social icons on dark backgrounds */
+
+    /* Other Variables */
+    --sectionPadding: 6rem 0;
+    --ItemBorderRadius: 0.7rem;
+}
+
+/* --- Base & Reset Styles --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: var(--primaryBackgroundColor);
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h5, h6, strong {
+    color: var(--primaryTextColor);
+}
+
+p {
+    font-size: 1rem;
+    line-height: 1.9rem;
+    color: var(--secondaryTextColor);
+}
+
+p, span, label, input, textarea, li {
+    color: var(--secondaryTextColor);
+}
+
+a {
+    text-decoration: none;
+    color: var(--primaryTextColor);
+}
+
+ul {
+    list-style: none;
+}
+
+.main-container {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+@media screen and (max-width: 1200px) {
+    .main-container {
+        width: 90%;
+    }
+}
+
+/* --- Buttons --- */
+.btn {
+    padding: 1rem 2rem;
+    background: var(--primaryIconColor);
+    color: var(--primaryBackgroundColor);
+    border: none;
+    border-radius: var(--ItemBorderRadius);
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover {
+    background: var(--primaryIconColorHover);
+    transform: translateY(-2px);
+}
+
+/* --- Header & Navigation --- */
+header {
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    background: transparent;
+    transition: background-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+header.scrolled {
+    background-color: rgba(245, 239, 231, 0.9); /* Semi-transparent Ivory */
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.logo a {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primaryTextColor);
+}
+
+header.scrolled .logo a,
+header.scrolled nav ul li a {
+    color: var(--primaryTextColor);
+}
+
+/* On hero, nav text needs to be light */
+#hero + header .logo a,
+#hero + header nav ul li a {
+     color: var(--heroTextColor);
+}
+
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+nav ul li a {
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--primaryIconColorHover);
+}
+
+/* --- Hero Section --- */
+#hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: var(--heroBackgroundColor);
+    color: var(--heroTextColor);
+    padding-top: 5rem;
+}
+
+#hero h1, #hero h2, #hero p {
+    color: var(--heroTextColor);
+}
+
+#hero h1 {
+    font-size: 3.5rem;
+    font-weight: 300;
+}
+
+#hero h2 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+
+.hero-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.social-links {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.social-links a svg {
+    fill: var(--socialIconColor);
+    width: 28px;
+    height: 28px;
+    transition: fill 0.3s ease, transform 0.3s ease;
+}
+
+.social-links a:hover svg {
+    fill: var(--borderColor); /* Beige on hover */
+    transform: translateY(-3px);
+}
+
+.hero-image img {
+    max-width: 400px;
+    border-radius: 50%;
+    border: 10px solid var(--primaryIconColor);
+}
+
+/* --- Services Section --- */
+#services {
+    padding: var(--sectionPadding);
+}
+
+.services-title, .portfolio-title, .skills-title {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.services-title h3, .portfolio-title h3, .skills-title h3 {
+    font-size: 2.2rem;
+    font-weight: 600;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.services {
+    padding: 3rem 2rem;
+    text-align: center;
+    background: var(--secondaryBackgroundColor);
+    border-radius: var(--ItemBorderRadius);
+    border: 1px solid var(--borderColor);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.services:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.services h4 {
+    margin: 1.5rem 0;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.services-icon {
+    background: var(--thirdBackgroundColor);
+    width: fit-content;
+    margin: 0 auto;
+    padding: 1rem 1.3rem;
+    border-radius: 0.5rem;
+}
+
+.services-icon svg {
+    fill: var(--primaryIconColor);
+}
+
+/* --- Portfolios Section --- */
+#portfolios {
+    padding: var(--sectionPadding);
+}
+
+.portfolio {
+    border-radius: var(--ItemBorderRadius);
+    overflow: hidden;
+    border: 1px solid var(--borderColor);
+    background: var(--secondaryBackgroundColor);
+    display: flex;
+    flex-direction: column;
+}
+
+.portfolio-cover {
+    height: 250px;
+}
+
+.portfolio-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.portfolio-info {
+    padding: 2rem 1.5rem;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.portfolio-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    margin-bottom: 1rem;
+}
+
+.portfolio-title h4 {
+    font-weight: 600;
+}
+
+.portfolio-link svg {
+    fill: var(--primaryIconColor);
+    transition: fill 0.3s ease;
+}
+
+.portfolio-link:hover svg {
+    fill: var(--primaryIconColorHover);
+}
+
+.portfolio-tags {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.portfolio-tags div {
+    background: var(--thirdBackgroundColor);
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--secondaryTextColor);
+}
+
+.portfolio-info p {
+    margin-top: auto;
+}
+
+/* --- Skills Section --- */
+#skills {
+    padding: var(--sectionPadding);
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.skills-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+}
+
+.skill-bar {
+    width: 100%;
+    height: 10px;
+    background: var(--borderColor);
+    border-radius: 10px;
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+.skill-bar::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background: var(--primaryIconColor);
+    border-radius: 10px;
+}
+
+.skill-html::before { width: 90%; }
+.skill-css::before { width: 80%; }
+.skill-js::before { width: 70%; }
+
+/* --- Pre-Footer (CTA) Section --- */
+.pre-footer {
+    padding: 5rem 0;
+    background: var(--heroBackgroundColor);
+    color: var(--heroTextColor);
+    text-align: center;
+    border-radius: var(--ItemBorderRadius);
+    margin: 0 auto;
+    width: 1200px;
+}
+
+.pre-footer h3, .pre-footer p {
+    color: var(--heroTextColor);
+}
+
+.pre-footer h3 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.pre-footer-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+/* --- Footer --- */
+footer {
+    padding: 3rem 0;
+    margin-top: var(--sectionPadding);
+    border-top: 1px solid var(--borderColor);
+}
+
+.footer-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 1rem;
+}
+
+.footer-socials svg {
+    fill: var(--secondaryTextColor);
+    transition: fill 0.3s ease;
+}
+
+.footer-socials a:hover svg {
+    fill: var(--primaryTextColor);
+}
+
+/* --- Burger Menu (for potential mobile view) --- */
+.burger {
+    display: none; /* Hidden on desktop */
+    cursor: pointer;
+}
+
+.burger div {
+    width: 25px;
+    height: 3px;
+    background-color: var(--primaryTextColor);
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+
+/* Add Responsive styles if needed */
+@media screen and (max-width: 768px) {
+    /* Example: adjust grid for smaller screens */
+    .grid-3 {
+        grid-template-columns: 1fr;
+    }
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+    .hero-wrapper {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+    .social-links {
+        justify-content: center;
+    }
+    .footer-wrapper {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    .pre-footer {
+        width: 90%;
+    }
+
+}
+/* --- Education Section --- */
+#education {
+    padding: var(--sectionPadding);
+    background-color: var(--secondaryBackgroundColor); /* Memberi warna latar berbeda agar menonjol */
+}
+
+.education-title {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.education-title h3 {
+    font-size: 2.2rem;
+    font-weight: 600;
+}
+
+.education-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* Satu kolom untuk tampilan yang bersih */
+    gap: 2rem;
+    max-width: 800px; /* Batasi lebar agar mudah dibaca */
+    margin: 0 auto;
+}
+
+.education-card {
+    background-color: var(--primaryBackgroundColor);
+    padding: 2rem;
+    border-radius: var(--ItemBorderRadius);
+    border: 1px solid var(--borderColor);
+}
+
+.education-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.education-header h4 {
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.education-years {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--primaryTextColor);
+}
+
+.education-institution {
+    font-size: 1rem;
+    color: var(--secondaryTextColor);
+}
+
+/* --- New Skills Bar --- */
+/* (Menambahkan persentase untuk skill baru) */
+
+.skill-html::before { width: 95%; }
+.skill-css::before { width: 90%; }
+.skill-flutter::before { width: 80%; }
+.skill-figma::before { width: 85%; }
+.skill-unity::before { width: 70%; }
+.skill-blender::before { width: 75%; }
+
+/* Responsive adjustments for Education Section */
+@media screen and (max-width: 600px) {
+    .education-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+}
